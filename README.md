@@ -6,6 +6,10 @@ See also [Chainstack Developer Portal](https://docs.chainstack.com/docs/masterin
 
 And [sign up with Chainstack](https://console.chainstack.com/sign-up?utm_source=github&utm_medium=referral&utm_campaign=web3-ai-trading-agent) for the best Web3 infrastructure & RPC nodes.
 
+> **Also by Chainstack**: ready-made trading skills for AI agents
+> - [**polyclaw**](https://github.com/chainstacklabs/polyclaw) — trade Polymarket prediction markets from chat.
+> - [**pumpclaw**](https://github.com/chainstacklabs/pumpclaw) — trade pump.fun and Raydium LaunchLab coins on Solana from chat.
+
 ⚠️ NOT FOR PRODUCTION: This code is for learning purposes only. We assume no responsibility for the code or its usage. Modify for your needs and learn from it—examples, issues, and PRs all contain valuable insights.
 
 ## Overview
